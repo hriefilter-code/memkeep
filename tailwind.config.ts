@@ -1,0 +1,200 @@
+import type { Config } from "tailwindcss";
+
+const config: Config = {
+  darkMode: ["class"],
+  content: [
+    "./pages/**/*.{ts,tsx}",
+    "./components/**/*.{ts,tsx}",
+    "./app/**/*.{ts,tsx}",
+    "./src/**/*.{ts,tsx}",
+  ],
+  theme: {
+    container: {
+      center: true,
+      padding: "1.25rem",
+      screens: {
+        "2xl": "1280px",
+      },
+    },
+    extend: {
+      colors: {
+        // Brand palette: deep forest green + cream + warm
+        forest: {
+          50: "#f0f5ee",
+          100: "#dde6d5",
+          200: "#b9cbab",
+          300: "#8eaa7c",
+          400: "#5f8151",
+          500: "#3f6438",
+          600: "#2f4d2a",
+          700: "#243c20",
+          800: "#1d2f1a",
+          900: "#152318",
+          950: "#0b150d",
+        },
+        sage: {
+          50: "#f4f7f3",
+          100: "#e8ede5",
+          200: "#d2dccb",
+          300: "#b0c1a4",
+          400: "#8ba278",
+          500: "#6c8758",
+          600: "#546b44",
+          700: "#425537",
+          800: "#37442f",
+          900: "#2f3929",
+          950: "#171e14",
+        },
+        cream: {
+          50: "#fdfcf7",
+          100: "#fbf7eb",
+          200: "#f6ecd0",
+          300: "#efdda9",
+          400: "#e7c77a",
+          500: "#e0b154",
+          600: "#cb953f",
+          700: "#a87633",
+          800: "#885d2e",
+          900: "#704d29",
+          950: "#43290f",
+        },
+        warm: {
+          50: "#faf9f7",
+          100: "#f3f1ec",
+          200: "#e7e2d8",
+          300: "#d5cdbe",
+          400: "#bcb09c",
+          500: "#a8987f",
+          600: "#99846c",
+          700: "#7e6c59",
+          800: "#67594c",
+          900: "#564b41",
+          950: "#2f2820",
+        },
+        // Service accent colors
+        coral: {
+          50: "#fdf2f2",
+          100: "#fbe4e4",
+          200: "#f7c8c8",
+          300: "#f0a0a0",
+          400: "#e76f6f",
+          500: "#d94c4c",
+          600: "#b93838",
+          700: "#992b2b",
+          800: "#7c2525",
+          900: "#641f1f",
+        },
+        plum: {
+          50: "#faf5fb",
+          100: "#f3e8f6",
+          200: "#e8d2ed",
+          300: "#d4abe0",
+          400: "#b87cce",
+          500: "#9c5bba",
+          600: "#82479e",
+          700: "#693680",
+          800: "#542c66",
+          900: "#3e204c",
+        },
+        ink: {
+          50: "#f6f6f5",
+          100: "#e7e7e5",
+          200: "#d0d0cd",
+          300: "#a9a9a4",
+          400: "#7d7d77",
+          500: "#64645e",
+          600: "#4f4f4a",
+          700: "#42423e",
+          800: "#383835",
+          900: "#1a1a18",
+        },
+        border: "#e7e2d8",
+        input: "#e7e2d8",
+        ring: "#3f6438",
+        background: "#fdfcf7",
+        foreground: "#1a1a18",
+        primary: {
+          DEFAULT: "#1d2f1a",
+          foreground: "#fdfcf7",
+        },
+        secondary: {
+          DEFAULT: "#f3f1ec",
+          foreground: "#243c20",
+        },
+        muted: {
+          DEFAULT: "#f3f1ec",
+          foreground: "#7e6c59",
+        },
+        accent: {
+          DEFAULT: "#dde6d5",
+          foreground: "#243c20",
+        },
+        destructive: {
+          DEFAULT: "#a87633",
+          foreground: "#fdfcf7",
+        },
+        card: {
+          DEFAULT: "#ffffff",
+          foreground: "#1a1a18",
+        },
+        popover: {
+          DEFAULT: "#ffffff",
+          foreground: "#1a1a18",
+        },
+      },
+      fontFamily: {
+        serif: ["var(--font-fraunces)", "ui-serif", "Georgia", "serif"],
+        sans: ["var(--font-dm-sans)", "ui-sans-serif", "system-ui", "sans-serif"],
+        display: ["var(--font-fraunces)", "ui-serif", "Georgia", "serif"],
+      },
+      borderRadius: {
+        lg: "1rem",
+        md: "0.625rem",
+        sm: "0.5rem",
+        xl: "1.25rem",
+        "2xl": "1.75rem",
+        "3xl": "2.25rem",
+      },
+      keyframes: {
+        "accordion-down": {
+          from: { height: "0" },
+          to: { height: "var(--radix-accordion-content-height)" },
+        },
+        "accordion-up": {
+          from: { height: "var(--radix-accordion-content-height)" },
+          to: { height: "0" },
+        },
+        "fade-up": {
+          "0%": { opacity: "0", transform: "translateY(20px)" },
+          "100%": { opacity: "1", transform: "translateY(0)" },
+        },
+        "fade-in": {
+          "0%": { opacity: "0" },
+          "100%": { opacity: "1" },
+        },
+        "soft-float": {
+          "0%, 100%": { transform: "translateY(0)" },
+          "50%": { transform: "translateY(-8px)" },
+        },
+        "shimmer": {
+          "0%": { backgroundPosition: "-200% 0" },
+          "100%": { backgroundPosition: "200% 0" },
+        },
+      },
+      animation: {
+        "accordion-down": "accordion-down 0.2s ease-out",
+        "accordion-up": "accordion-up 0.2s ease-out",
+        "fade-up": "fade-up 0.8s ease-out forwards",
+        "fade-in": "fade-in 0.8s ease-out forwards",
+        "soft-float": "soft-float 6s ease-in-out infinite",
+        "shimmer": "shimmer 3s ease-in-out infinite",
+      },
+      backgroundImage: {
+        "grain": "url('data:image/svg+xml,%3Csvg viewBox=%220 0 200 200%22 xmlns=%22http://www.w3.org/2000/svg%22%3E%3Cfilter id=%22noiseFilter%22%3E%3CfeTurbulence type=%22fractalNoise%22 baseFrequency=%220.85%22 numOctaves=%223%22 stitchTiles=%22stitch%22/%3E%3C/filter%3E%3Crect width=%22100%25%22 height=%22100%25%22 filter=%22url(%23noiseFilter)%22 opacity=%220.4%22/%3E%3C/svg%3E')",
+      },
+    },
+  },
+  plugins: [require("tailwindcss-animate")],
+};
+
+export default config;
